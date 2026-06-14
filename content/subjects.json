@@ -1,0 +1,18 @@
+[
+  {
+    "id": "math",
+    "label": "Mathématiques",
+    "icon": "📐",
+    "color": "#2D6A4F",
+    "lessons": [
+      {
+        "id": "math-ch1-limits",
+        "title": "Limites et continuité",
+        "videoId": "YOUTUBE_ID_HERE",
+        "pdfUrl": "/content/pdfs/math-ch1.pdf",
+        "xpReward": 50,
+        "quizId": "math-ch1"
+      }
+    ]
+  }
+]
